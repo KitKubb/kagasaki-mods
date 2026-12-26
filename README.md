@@ -15,7 +15,7 @@ Independent fan-made vehicle and character mod portfolio from Thailand. This Git
 | Ferrari SF90 Spider | 1.2 | Itali RSX | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/sf90-v1.2) |
 | Lamborghini Revuelto | 1.1 | Vitello | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/revuelto-v1.1) |
 | Porsche 911 GT3 | 1.2 | Comet S2 | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/gt3-v1.2) |
-| Honda Civic Type R FL5 Wide Body | 1.0 | Sugoi | Published; not yet available on GitHub |
+| Honda Civic Type R FL5 Wide Body | 1.0 | Sugoi | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/fl5-v1.0) |
 
 ### Motorcycles
 
