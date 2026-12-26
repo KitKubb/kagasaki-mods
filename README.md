@@ -4,16 +4,30 @@ Independent fan-made vehicle and character mod portfolio from Thailand. This Git
 
 ## Releases
 
+[Cars](#cars) · [Motorcycles](#motorcycles) · [Characters](#characters) · [Bug reports and feedback](#bug-reports-and-feedback)
+
+### Cars
+
 | Mod | Version | Replaces | Official GitHub release & download |
 | --- | --- | --- | --- |
-| BMW M4 Competition | 1.0 | Cypher | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/bmw-m4-v1.0) |
-| Mercedes-AMG C43 | 1.13 | Schafter S | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/c43-v1.13) |
-| Ferrari SF90 Spider | 1.1 | Itali RSX | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/sf90-v1.1) |
-| Lamborghini Revuelto | 1.0 | Vitello | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/revuelto-v1.0) |
-| Lucia New Look | 2.2 | Lucia appearance | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/lucia-v2.2) |
-| Ducati Streetfighter V4 S | 1.0 | Lectro | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/ducati-v21) |
+| BMW M4 Competition | 1.1 | Cypher | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/bmw-m4-v1.1) |
+| Mercedes-AMG C43 | 1.14 | Schafter S | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/c43-v1.14) |
+| Ferrari SF90 Spider | 1.2 | Itali RSX | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/sf90-v1.2) |
+| Lamborghini Revuelto | 1.1 | Vitello | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/revuelto-v1.1) |
 | Porsche 911 GT3 | 1.2 | Comet S2 | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/gt3-v1.2) |
 | Honda Civic Type R FL5 Wide Body | 1.0 | Sugoi | Published; not yet available on GitHub |
+
+### Motorcycles
+
+| Mod | Version | Replaces | Official GitHub release & download |
+| --- | --- | --- | --- |
+| Ducati Streetfighter V4 S | 1.0 | Lectro | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/ducati-v21) |
+
+### Characters
+
+| Mod | Version | Replaces | Official GitHub release & download |
+| --- | --- | --- | --- |
+| Lucia New Look | 2.3 Classic | Lucia appearance | [GitHub Release](https://github.com/KitKubb/kagasaki-mods/releases/tag/lucia-v2.3) |
 
 ## Bug reports and feedback
 
